@@ -1,0 +1,17 @@
+sayi = int(input("dogal sayiyi giriniz : "))
+
+original  = sayi # orijinal sayıyı saklıyoruz 
+
+ters = 0 
+kontrol = sayi 
+
+while kontrol > 0 : 
+    son_basamak = kontrol % 10 
+    ters = ters * 10 + son_basamak
+    kontrol = kontrol // 10 
+
+if original==ters: 
+     print("bu sayi polindromdur")
+else: 
+    print("polindrom değil")
+         
