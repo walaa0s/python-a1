@@ -1,0 +1,39 @@
+#bir node class aç()LİNKED LİST
+class Node : 
+  def __init__(self, data) : #single underskor private protected yani çağıramazsın 
+      #classa ait metod kullancaksan self ile kullan . this in cs
+    self.head =   
+    self.data = None #bu bir atttributedır 
+      self.next= None 
+      self.prev =None#başta hepsi none 
+#metodlar tanımlanıd isimleriyle self ile 
+  #sadece sol _ kulanırsam başka fonklarda erişim sağlar 
+    #nesneyi yazdırmamak için string def oluştur
+  def __str__(self) :
+    return str(self , data )
+
+    ##sona ekleme 
+    def add(self, data ): 
+      if self.data == None :  #liste henüz boş mu /ben ilk eleman mıyım 
+        self.data = data 
+      elif self.next == None #ben son eleman mıyım 
+
+      else : #bu ikisinin arasında 
+        self.next.add(data) 
+      ##araya eleman ekleme ödevdir 
+  
+        ##aslında bu recursive fonksiyondur
+      
+      
+      newnode= Node()
+      newnode.data = data 
+      self.next =newnode 
+      newnode.prev = self
+      
+head =Node
+head.add(5)
+head.add(3)
+head.add(29)
+nod tanımla 5 ekle
+2.node ekle 5 idi self.next none dur newnode oldu  ekle . new node prev i self oldu ben 
+print(head , head.next.next ,head.next.next.prev)
